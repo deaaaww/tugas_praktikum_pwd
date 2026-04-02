@@ -1,0 +1,98 @@
+body {
+    font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+    background-color:beige;
+    color: black;
+    margin-top: 0px;
+    padding:0px; 
+    margin-bottom: 50px;
+}
+
+.navbar-brand{
+    font-weight: bold;
+}
+
+.komunitas{
+    font-weight: bold;
+}
+
+.datang{
+    font-weight: 900px;
+    font-style: italic;
+    margin-left: 90px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.kucing1{
+    width: 540px;
+    border-radius: 10px;
+    border: black solid 5px;
+}
+
+.pertama{
+    color: coral;
+    text-align: left;
+    font-size: 12px;
+    font-style: bold;
+    margin-bottom: 10px;
+}
+
+.kedua{
+    color: blue;
+    text-align: left;
+    margin-top: 0px;
+    font-size: 12px;
+    font-style: bold;
+    margin-bottom: 5px;
+}
+
+.ketiga{
+    color: black;
+    text-align: left;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.keempat{
+    color: purple;
+    text-align: left;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 10px;
+    font-size: 12px;
+    font-style: bold;
+}
+
+.tombol1{
+    margin-left: 90px;
+    margin-top: 0px;
+}
+
+h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.form{
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.welcome{
+    text-align: center;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+.image{
+    margin-top: 30px;
+    margin-bottom: 5px;
+    text-align: center;
+    font-weight:bold;
+}
+
+.kucing2{
+    width: 600px;
+    margin-left: 20px;
+    margin-bottom: 0px;
+}
